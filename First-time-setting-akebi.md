@@ -9,13 +9,14 @@ If you haven't buy one, buy it from:
 Verify yourself here:
 ![VERIFY](image-13.png)
 
-#### Got kicked? You're stupid that's why 👍🏻
+Got kicked? You're stupid that's why 👍🏻
 
-#### After you made purchase from reseller or official website. You should get download link and license key. If not ask your respective reseller/seller.
+After you made purchase from reseller or official website. You should get download link and license key. If not ask your respective reseller/seller.
 
 # Video how to setup Akebi 4.3 and above
 
 [How to setup for the first time](https://www.youtube.com/watch?v=v01MIKl9_8E)
+[Ways to put keys into Akebi](https://youtu.be/9PUCk59ZJKc)
 
 ## How to find your Genshin installation path
 
