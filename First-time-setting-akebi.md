@@ -31,7 +31,7 @@ After you made purchase from reseller or official website. You should get downlo
 7. Open your akebi and wait for popup that ask for path ![Alt text](<Screenshot 2024-01-13 233806.png>)
 8. When game launch, wait for popup
    1. > First time setup is better to go in window mode so you can see the console popup after the game launch.
-   2. Copy the license key starting from ```AKEBI-30DAYFULL-XXXXX-XXXXX-XXXXX``` and right click into the console when popup. 
+   2. Copy the license key starting from ```AKEBI-30DAYFULL-XXXXX-XXXXX-XXXXX``` and right click into the console when popup. <br> ![Alt text](image-27.png)
    3. Press enter.
    4. Wait for a while for the cheat to inject properly.
 9. Press ```F1``` or ```FN + F1``` to open game menu.
@@ -43,7 +43,10 @@ After you made purchase from reseller or official website. You should get downlo
 > * When game launch, focus the game and press ```Alt + enter``` to go window mode. After enter the key and able to open the menu by clicking ```F1``` or ```FN + F1```, press the key again to go back fullscreen mode.
 
 > [!WARNING]
-> No need to rush enter world, right click anywhere in the game to focus only until the cheat is successfully implemented. Wait until everything is successfully loaded, only after that you can enter your world and do in general anything!!!
+> * No need to rush enter world, right click anywhere in the game to focus only until the cheat is successfully implemented. Wait until everything is successfully loaded, only after that you can enter your world and do in general anything!!!
+> * Do not move to the cheat with special characters! (only alphabet), if your user name is special characters, put it in ```C:\Program Files``` launch from there. 
+> * ✅ Good: `С:\AkebiPrivate\AkebiLauncher.exe`
+> * ❌ No good: `С:\Читы\林治平\Akebi\AkebiLauncher.exe`
 
 > [!IMPORTANT]
 > 1. Make sure you have antivirus off or make exception, Windows defender refer here : [Windows defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26#:~:text=Go%20to%20Start%20%3E%20Settings%20%3E%20Update,%2C%20file%20types%2C%20or%20process.)
@@ -61,6 +64,15 @@ After you made purchase from reseller or official website. You should get downlo
 
 # QNA
 
+1. Akebi console says game succesfully injected but game doesn't launch.
+   1. check if your game path is correct in the ini file.
+   2. Find each folder (open using notepad) until you see something similar like this:
+      1. ![Alt text](image-22.png)
+   3. Check is your antivirus off (3rd party AV like *Kaspersky* is very annoying, you should remove it 👍)
+2. My akebi has update but always fail, how do I update?
+   1. You can ask reseller for new link to download, delete the old exe and replace the new one.
+   2. Download updates or just the cheat itself can be downloaded from the direct link. Use `Firefox` or `Brave` browser as `chrome` browser will show refused to connect.
+
 ## How to import setting config to Akebi in 4.3 version
 
 [How to migrate setting to Akebi](https://youtu.be/67IHjLXErjc)
@@ -71,6 +83,7 @@ After you made purchase from reseller or official website. You should get downlo
 >
 >Example for the content in the setting cfg file:
 > ![Example](image-15.png)
+> 
 
 
 
