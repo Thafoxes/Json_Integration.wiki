@@ -25,3 +25,8 @@
      * Can't reproduce it? State clearly when, how... Unless is random
    > If this is a bug, better record a video that you can reproduce it and upload to youtube and make it unlisted (for your safety) then send link to the github.
 
+# Special thanks 
+
+Special thanks to this creator who made this manual so I can update and refer here <br>
+https://docs.bibika.fun/
+
