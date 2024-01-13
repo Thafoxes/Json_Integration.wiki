@@ -41,6 +41,6 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
 
 ![Example open treasure chests](https://github.com/Thafoxes/Json_Integration/assets/43284628/c4bb3d06-ea90-4e52-82e0-39923340337c)
 
-<li> In your akebi folder, create a folder call**teleports** . </li>
+<li> In your akebi folder, create a folder call **teleports** . </li>
 </ol>
 
