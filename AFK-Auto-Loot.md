@@ -88,7 +88,7 @@ Remember to turn off auto perform after finished! VERY IMPORTANT
 
 ### There you go! You made yourself a afk auto loot.
 
-# How to swap Json file while Akebi running
+# How to swap Json file while Akebi running AKA: Hotswapping json files
 
 A video guide can be seen in here:   [Hotswap Json files](https://youtu.be/SMZlITVtjc0?si=XefwhAH56DR2ijwz)
 
