@@ -36,14 +36,14 @@ After you made purchase from reseller or official website. You should get downlo
    4. Wait for a while for the cheat to inject properly.
 9. Press ```F1``` or ```FN + F1``` to open game menu.
 
-### Optional
 
 > [!TIP]
 > * After open menu, go to setting tab change your ``language`` (if you want) and ``show info window`` so next time when you open the game and wait you will know if is injected before you enter the game.
 > * First time setup is better to go in window mode so you can see the console popup after the game launch.
 > * When game launch, focus the game and press ```Alt + enter``` to go window mode. After enter the key and able to open the menu by clicking ```F1``` or ```FN + F1```, press the key again to go back fullscreen mode.
 
-
+> [!WARNING]
+> No need to rush enter world, right click anywhere in the game to focus only until the cheat is successfully implemented. Wait until everything is successfully loaded, only after that you can enter your world and do in general anything!!!
 
 > [!IMPORTANT]
 > 1. Make sure you have antivirus off or make exception, Windows defender refer here : [Windows defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26#:~:text=Go%20to%20Start%20%3E%20Settings%20%3E%20Update,%2C%20file%20types%2C%20or%20process.)
