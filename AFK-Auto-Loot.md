@@ -4,6 +4,13 @@ This post is to understand how to setup AFK auto loot using Akebi.
 
 > You can refer to my video here: [Youtube video](https://youtu.be/KIGe44NMjRc)
 
+You can download the configuration from here: [Discord download link](https://cdn.discordapp.com/attachments/1195371190739533874/1195371190856990730/cfg_for_auto_loot.json?ex=65b3bf2c&is=65a14a2c&hm=7f3f29750db28c1e0057ff046260e756e35edf574bf895cb90a7a728814547ff&)
+
+### How to import setting configuration in Akebi 
+[Youtube link](https://youtu.be/67IHjLXErjc)
+
+
+
 ## Json files download from github 
 
 **Json files Chinese Version:** [Json files Chinese Version](https://github.com/Xcating/Json_Integration "Thank you to these contributors")
