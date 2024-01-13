@@ -17,19 +17,40 @@ Verify yourself here:
 
 [How to setup for the first time](https://www.youtube.com/watch?v=v01MIKl9_8E)
 
-> First time setup is better to go in window mode so you can see the console popup after the game launch.
+## How to find your Genshin installation path
+
+### 99% OF NEW USERS WILL GET THIS STEP WRONG BECAUSE THEY HAVE 2 GAME PATH AND ALWAYS ASK WHY DOESN'T WORK
+1. Open your Genshin Launcher
+2. Click the list icon ![Alt text](image-18.png)
+3. ![Alt text](image-19.png)
+4. Click the installation location: ![Alt text](image-20.png)
+5. Click use another folder
+6. Right click the file path and copy. ![Alt text](image-21.png)
+7. Open your akebi and wait for popup that ask for path ![Alt text](<Screenshot 2024-01-13 233806.png>)
+8. When game launch, wait for popup
+   1. > First time setup is better to go in window mode so you can see the console popup after the game launch.
+   2. Copy the license key starting from ```AKEBI-30DAYFULL-XXXXX-XXXXX-XXXXX``` and right click into the console when popup. 
+   3. Press enter.
+   4. Wait for a while for the cheat to inject properly.
+9. Press ```F1``` or ```FN + F1``` to open game menu.
+
+### Optional
 
 > [!TIP]
-> When game launch, focus the game and press ```Alt + enter``` to go window mode. After enter the key and able to open the menu by clicking ```F1``` or ```FN + F1```, press the key again to go back fullscreen mode.
+> * After open menu, go to setting tab change your ``language`` (if you want) and ``show info window`` so next time when you open the game and wait you will know if is injected before you enter the game.
+> * First time setup is better to go in window mode so you can see the console popup after the game launch.
+> * When game launch, focus the game and press ```Alt + enter``` to go window mode. After enter the key and able to open the menu by clicking ```F1``` or ```FN + F1```, press the key again to go back fullscreen mode.
 
 
 
 > [!IMPORTANT]
 > 1. Make sure you have antivirus off or make exception, Windows defender refer here : [Windows defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26#:~:text=Go%20to%20Start%20%3E%20Settings%20%3E%20Update,%2C%20file%20types%2C%20or%20process.)
-> 2. No overlay software enabled, **e.g: MSI Overlay software**
+> 2. No overlay software enabled, **e.g: MSI Overlay software, Translucent TB**
 > 3. Make sure you have extract file to its folder ![Alt text](image-14.png)
 > 4. NO putting folder in ```C:/```, atleast in ```C:\Program Files```.
 > 5. School or some vpn will have firewall block, if you see that your akebi can't make it through the login screen. you might wanna use/change vpn.
+> 6. If you have Onedrive enabled, right click and select ```Always keep on this device```. To know you have onedrive sync, look this ![Alt text](image-16.png)
+> ![Alt text](image-17.png)
 
 
 ### Optional:
