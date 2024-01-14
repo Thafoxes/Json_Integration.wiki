@@ -64,18 +64,18 @@ After you made purchase from reseller or official website. You should get downlo
 
 # QNA
 
-1. Akebi console says game succesfully injected but game doesn't launch.
+## 1. Akebi console says game succesfully injected but game doesn't launch.
    1. check if your game path is correct in the ini file.
    2. Find each folder (open using notepad) until you see something similar like this:
       1. ![Alt text](image-22.png)
    3. Check is your antivirus off (3rd party AV like *Kaspersky* is very annoying, you should remove it 👍)
-2. My akebi has update but always fail, how do I update?
+## 2. My akebi has update but always fail, how do I update?
    1. You can ask reseller for new link to download, delete the old exe and replace the new one.
    2. Download updates or just the cheat itself can be downloaded from the direct link. Use `Firefox` or `Brave` browser as `chrome` browser will show refused to connect.
-3. I need to use RIVA Tuner in MSI afterburner software
+## 3. I need to use RIVA Tuner in MSI afterburner software
    1.  Enable Use Microsoft Detours API Hooking as shown in the screenshot below: <br> ![Alt text](image-33.png)
 
-## How to import setting config to Akebi in 4.3 version
+4. ## How to import setting config to Akebi in 4.3 version
 
 [How to migrate setting to Akebi](https://youtu.be/67IHjLXErjc)
 > [!TIP]
