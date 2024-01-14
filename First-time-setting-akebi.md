@@ -72,6 +72,8 @@ After you made purchase from reseller or official website. You should get downlo
 2. My akebi has update but always fail, how do I update?
    1. You can ask reseller for new link to download, delete the old exe and replace the new one.
    2. Download updates or just the cheat itself can be downloaded from the direct link. Use `Firefox` or `Brave` browser as `chrome` browser will show refused to connect.
+3. I need to use RIVA Tuner in MSI afterburner software
+   1.  Enable Use Microsoft Detours API Hooking as shown in the screenshot below: <br> ![Alt text](image-33.png)
 
 ## How to import setting config to Akebi in 4.3 version
 
