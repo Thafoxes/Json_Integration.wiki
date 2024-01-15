@@ -89,10 +89,12 @@ After you made purchase from reseller or official website. You should get downlo
 
 # Troubleshooting Game crashed after launching Akebi midway
 
-* Make sure your game is in window mode (`alt + enter` on game) so you can see what's going on on the console. If is update, you may want to wait until update, reopen the cheats. <br> If it fails, refer to solution below:
+* Make sure your game is in window mode (`alt + enter` on game) so you can see what's going on on the console. If is update, you may want to wait until update, reopen the cheats. <br> If it fails, refer to solution below: <br> [How to download Akebi from direct link](#how-to-download-akebi-from-direct-link)
 
 
 > 90% of the issue is due to update and people be panicking and angry 
+
+# How to download Akebi from direct link
 
 * You can download directly from Akebi direct link using Powershell or you can request from reseller for a new link.
 
