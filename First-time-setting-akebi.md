@@ -89,22 +89,22 @@ After you made purchase from reseller or official website. You should get downlo
 
 # Troubleshooting Game crashed after launching Akebi midway
 
-* Make sure your game is in window mode (`alt + enter` on game) so you can see what's going on on the console.
+* Make sure your game is in window mode (`alt + enter` on game) so you can see what's going on on the console. If is update, you may want to wait until update, reopen the cheats. <br> If it fails, refer to solution below:
 
-A video guide here: [Shoutout to Menleev for making this video tutorial](https://youtu.be/TR5oyuFR7fI?si=JsEMFu0D0xaQDYlV)
 
 > 90% of the issue is due to update and people be panicking and angry 
 
 * You can download directly from Akebi direct link using Powershell or you can request from reseller for a new link.
 
+* A video guide here: [Shoutout to Menleev for making this video tutorial](https://youtu.be/TR5oyuFR7fI?si=JsEMFu0D0xaQDYlV)
 
-1. Create a folder name `akebi` or anything (ONLY ALPHABET CHARACTERS)
-2. Enter the folder then right click press `Open in terminal.`
-3. ![Alt text](image-48.png)
-4. Type this ```$ProgressPreference = 'SilentlyContinue'```
-5. Type this ```curl -O http://akebi-private.com/uploads/AkebiPrivate.zip```
-6. Your folder will show <br> ![Alt text](image-47.png)
-7. The zip file will show in the folder.
+  1. Create a folder name `akebi` or anything (ONLY ALPHABET CHARACTERS)
+  2. Enter the folder then right click press `Open in terminal.`
+  3. ![Alt text](image-48.png)
+  4. Type this ```$ProgressPreference = 'SilentlyContinue'```
+  5. Type this ```curl -O http://akebi-private.com/uploads/AkebiPrivate.zip```
+  6. Your folder will show <br> ![Alt text](image-47.png)
+  7. The zip file will show in the folder.
 
 >[!TIP]
 > If you are using command promp (CMD), make sure you 
