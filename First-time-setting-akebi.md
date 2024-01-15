@@ -113,12 +113,11 @@ After you made purchase from reseller or official website. You should get downlo
   7. The zip file will show in the folder.
 
 >[!TIP]
-> If you are using command promp (CMD), make sure you 
+> If you are using command prompt (CMD), make sure you 
 >  1. Create a folder 
->  2. Open in terminal (windows 10 users might have to open from search box then `cd C://your file path` to get to your folder path)
->  3. Click the `+` sign and select Command Prompt ![Alt text](image-49.png)
->  4. use this command line ```curl -O http://akebi-private.com/uploads/AkebiPrivate.zip``` <br>![Alt text](image-50.png)
-
+>  2. In the folder, press the file path and type `cmd` <br> ![Alt text](image-51.png)
+>  3. use this command line ```curl -O http://akebi-private.com/uploads/AkebiPrivate.zip``` <br> ![Alt text](image-52.png)
+>  4. Check your folder, it should be done...
 
 
 
