@@ -57,7 +57,7 @@ After you made purchase from reseller or official website. You should get downlo
 > 2. No overlay software enabled, **e.g: MSI Overlay software, Translucent TB**
 > 3. Make sure you have extract file to its folder ![Alt text](image-14.png)
 > 4. NO putting folder in ```C:/```, atleast in ```C:\Program Files```.
-> 5. School or some vpn will have firewall block, if you see that your akebi can't make it through the login screen. you might wanna use/change vpn.
+> 5. School or some vpn will have firewall block, if you see that your akebi can't make it through the login screen. you might wanna use/change vpn. Recomend VPN:  [WARP VPN](https://1.1.1.1/)
 > 6. If you have Onedrive enabled, right click `akebi folder` and select ```Always keep on this device```. <br> To know you have onedrive sync, look image below: ![Alt text](image-16.png)
 > ![Alt text](image-17.png)
 
