@@ -65,7 +65,7 @@ After you made purchase from reseller or official website. You should get downlo
 # QNA
 
 ## 1. Akebi console says game succesfully injected but game doesn't launch.
-   1. check if your game path is correct in the ini file.
+   1. check if your game path is correct in the ini file. (USE GENSHIN LAUNCHER AS YOUR GUIDELINE, DONT JUST SEE `GenshitWeebpact.exe` AND THINK YOU GOT IT RIGHT, NO IS NOT!) <br> REFER BACK TO [How to find your game path folder directory](#99-of-new-users-will-get-this-step-wrong-because-they-have-2-game-path-and-always-ask-why-doesnt-work)
    2. Find each folder (open using notepad) until you see something similar like this:
       1. ![Alt text](image-22.png)
    3. Check is your antivirus off (3rd party AV like *Kaspersky* is very annoying, you should remove it 👍)
