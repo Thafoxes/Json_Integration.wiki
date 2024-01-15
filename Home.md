@@ -1,5 +1,8 @@
 Welcome to the Akebi wiki!
 
+My Discord channel: https://discord.gg/kokabibbt
+Join for more tuts and updates!
+
 # First time setup for akebi
 [Setup for akebi](https://github.com/Thafoxes/Json_Integration/wiki/First-time-setting-akebi)
 
