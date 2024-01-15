@@ -11,6 +11,10 @@ Verify yourself here:
 
 Got kicked? You're stupid that's why 👍🏻
 
+Buy from here or `how to buy official for official website` <br> ![Alt text](<Screenshot 2024-01-15 130514.png>)
+
+Dm them or make purchase from their website
+
 After you made purchase from reseller or official website. You should get download link and license key. If not ask your respective reseller/seller.
 
 # Video how to setup Akebi 4.3 and above
