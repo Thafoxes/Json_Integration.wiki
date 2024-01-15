@@ -112,17 +112,17 @@ A video guide can be seen in here:   [Hotswap Json files](https://youtu.be/SMZlI
 
 # QnA
 
-1. Can I use enable interporlation?
+## 1. Can I use enable interporlation?
    1. Yes, but enable ```noclip``` in ```player``` tab. It might farm along the journey?
-2. What is interpolation?
+## 2. What is interpolation?
    1. Basically is just glide to the place you want to collect chests.
-3. Can I use fast teleportation?
+## 3. Can I use fast teleportation?
    1. Not recomended as position will be a bit off as game doesn't render fast.
-4. Can I put all Json files into the folder?
+## 4. Can I put all Json files into the folder?
    1. I won't recomend to put everything into the ```teleports``` as there is a chances your game might crash or lost teleport due to teleport failure. You will lost progress if that case. Please do it folder by folder
-5. Kill aura is danger function, is it really okay to use it?
+## 5. Kill aura is danger function, is it really okay to use it?
    1. Just follow my setting, you will be fine!
-6. Some chests doesnt solve for me!
+## 6. Some chests doesnt solve for me!
    1. Auto loot/chests doesn't solve 100% of the puzzle, only 80% of the puzzle. Especially the **sequence puzzle** chests!
 
 
