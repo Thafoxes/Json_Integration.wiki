@@ -89,7 +89,9 @@ After you made purchase from reseller or official website. You should get downlo
 
 # Troubleshooting Game crashed after launching Akebi midway
 
-* Make sure your game is in window mode so you can see what's going on on the console.
+* Make sure your game is in window mode (`alt + enter` on game) so you can see what's going on on the console.
+
+A video guide here: [Shoutout to Menleev for making this video tutorial](https://youtu.be/TR5oyuFR7fI?si=JsEMFu0D0xaQDYlV)
 
 > 90% of the issue is due to update and people be panicking and angry 
 
