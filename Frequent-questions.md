@@ -25,6 +25,10 @@
      * Can't reproduce it? State clearly when, how... Unless is random
    > If this is a bug, better record a video that you can reproduce it and upload to youtube and make it unlisted (for your safety) then send link to the github.
 
+## 6. The console shows this, what do I do?
+![Alt text](image-55.png)
+* Restart the game, is means there's an update for the software.
+
 # Special thanks 
 
 Special thanks to this creator who made this manual so I can update and refer here <br>
