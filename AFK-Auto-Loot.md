@@ -60,12 +60,13 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
 4. Launch your akebi
 5. Open menu using ```F1``` or ```FN + F1``` if your key is default
    1. Turn on the following setup
-      1. Godmode
+      1. Godmode <br> ![Alt text](image-54.png)
       2. Autoloot
          1. Auto disable
          2. Range under 150m
          3. Auto treasure (all option enable)
          4. Auto filter (all option enable) 
+         5. ![Alt text](image-53.png)
       3. Auto destroy (tick all entity) range max
       4. Auto puzzle (max range) all option
       5. Speed around that figure should be okay
