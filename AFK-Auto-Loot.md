@@ -4,6 +4,29 @@ This post is to understand how to setup AFK auto loot using Akebi.
 
 > You can refer to my video here: [Youtube video](https://youtu.be/KIGe44NMjRc)
 
+# Manual auto loot/ farm using Akebi setting
+
+ Open menu using ```F1``` or ```FN + F1``` if your key is default
+   1. Turn on the following setup
+      1. Godmode, Noclip (optional, if you want to fly around farming. Please set hotkey to toggle on off because some items cannot be collected with noclip on!) <br> ![Alt text](image-54.png) ![Alt text](image-56.png)
+      2. Manual killing monsters setting
+         1. ![Alt text](image-57.png)
+      3. Autoloot
+         1. Auto disable when bag is full (ON)
+         2. Range under 150m
+         3. Auto treasure (all option enable)
+         4. Auto filter (all option enable) 
+         5. ![Alt text](image-53.png)
+      4. Auto destroy (tick all entity) range max
+      5. Auto puzzle (max range) all option
+      6. Speed around that figure should be okay
+         1. ![Alt text](image-4.png) 
+      7. Mob Vacuum
+         1. ![Alt text](image-5.png)
+      8. **Kill aura. Optional but requires manual hit enemy.**
+         1. ![Alt text](image-6.png)
+         2. Damage under 50% of the slide bar is enough. ![Alt text](image-7.png)
+
 
 ## Setting configuration download
 
